@@ -1,0 +1,1 @@
+"""Bugify backend application package."""
